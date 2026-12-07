@@ -2,7 +2,7 @@
 
 A fraud detection model for the banking sector that identifies fraudulent credit card transactions from transaction history, with a Streamlit app to try it. The project tackles a very imbalanced dataset (0.17% fraud), compares five classifiers, and combines the strongest two (Random Forest and XGBoost) into a soft-voting fusion model.
 
-**Live demo:** [add your Streamlit link here after deploying]
+**Live demo:** https://credit-card-fraud-detection-sibani-sri-perni.streamlit.app/
 
 ## Overview
 
