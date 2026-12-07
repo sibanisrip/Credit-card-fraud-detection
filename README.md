@@ -418,4 +418,4 @@ The project builds a fraud detector that handles heavy class imbalance with SMOT
 - [scikit-learn](https://scikit-learn.org), [XGBoost](https://xgboost.readthedocs.io) and [imbalanced-learn](https://imbalanced-learn.org) for the modeling tools.
 - [Streamlit](https://streamlit.io) for the web framework and Community Cloud hosting.
 
-**Status:** Complete and deployed on Streamlit Community Cloud. Last updated: December 2026.
+**Status:** Complete and deployed on Streamlit Community Cloud.
